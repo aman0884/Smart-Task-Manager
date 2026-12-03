@@ -1,0 +1,190 @@
+
+/* Reset */
+.header h1 {
+    font-weight: 800;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px 20px;
+    color: #1f2937;
+}
+
+/* Main container */
+.container {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* Todo form card */
+.todo-form {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+    margin-bottom: 28px;
+}
+
+.todo-form h2 {
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+/* Form fields */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+/* Add button */
+.add-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* Task list heading */
+.list-heading {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Task list */
+#mainArea {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual todo card */
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.todo-item:hover {
+    transform: translateY(-3px);
+}
+
+/* Todo text */
+.todo-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.todo-title {
+    display: block;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.todo-description {
+    display: block;
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Delete button */
+.delete-btn {
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background: #fee2e2;
+    color: #dc2626;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    body {
+        padding: 25px 14px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .todo-form {
+        padding: 21px;
+    }
+
+    .todo-item {
+        padding: 15px;
+    }
+}
